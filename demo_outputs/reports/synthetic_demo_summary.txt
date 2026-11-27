@@ -1,0 +1,10 @@
+SYNTHETIC WORKFORCE DEMONSTRATION DATA
+======================================
+All records were independently generated for demonstration.
+They do not represent actual employees or any real company.
+
+Number of synthetic records: 1200
+Number of dataset columns: 31
+Synthetic employees marked as left: 389
+Synthetic attrition rate: 32.42%
+Number of hotspot categories: 74

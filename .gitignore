@@ -1,0 +1,32 @@
+# Python environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+
+# Private internship dataset - never publish
+data/*.csv
+!data/demo_workforce_data.csv
+
+# Private reports and charts derived from internship dataset
+outputs/
+# Private analysis scripts associated with non-public internship data
+src/01_data_validation.py
+src/02_eda_overview.py
+src/03_department_role_analysis.py
+src/04_demographic_analysis.py
+src/05_tenure_analysis.py
+src/06_workload_travel_analysis.py
+src/07_risk_hotspot_analysis.py
